@@ -1,55 +1,6 @@
 {
   "stories": [
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-      "published": "2026-11-14T17:30:00+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "Production MLOps at GS Caltex with Amazon SageMaker Canvas, part 1",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1",
-      "published": "2026-11-13T23:22:09+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "XYBench: Helping with the problem behind the question",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/allenai/xybench",
-      "published": "2026-11-13T17:02:35+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/shield",
-      "published": "2026-11-13T08:00:00+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit",
-      "published": "2026-11-14T16:34:15+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard",
-      "published": "2026-11-13T22:30:12+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "published": "2026-11-13T14:05:22+00:00",
-      "covered_at": "2026-11-14T18:48:42.911355+00:00"
-    },
-    {
       "title": "Where was Nvidia’s security team?",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team",
@@ -664,6 +615,20 @@
       "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
       "published": "2026-11-25T19:44:24+00:00",
       "covered_at": "2026-11-27T22:14:19.031992+00:00"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "published": "2026-11-28T17:46:47+00:00",
+      "covered_at": "2026-11-28T21:12:20.669755+00:00"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "published": "2026-11-28T14:00:00+00:00",
+      "covered_at": "2026-11-28T21:12:20.669755+00:00"
     }
   ]
 }
