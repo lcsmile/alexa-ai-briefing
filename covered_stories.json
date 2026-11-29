@@ -1,41 +1,6 @@
 {
   "stories": [
     {
-      "title": "Where was Nvidia’s security team?",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team",
-      "published": "2026-11-15T00:08:07+00:00",
-      "covered_at": "2026-11-15T19:26:18.246224+00:00"
-    },
-    {
-      "title": "Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime",
-      "published": "2026-11-13T22:02:39+00:00",
-      "covered_at": "2026-11-15T19:26:18.246224+00:00"
-    },
-    {
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/amplitude",
-      "published": "2026-11-12T20:00:00+00:00",
-      "covered_at": "2026-11-15T19:26:18.246224+00:00"
-    },
-    {
-      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang",
-      "published": "2026-11-14T21:41:22+00:00",
-      "covered_at": "2026-11-15T19:26:18.246224+00:00"
-    },
-    {
-      "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures",
-      "published": "2026-11-13T21:53:40+00:00",
-      "covered_at": "2026-11-15T19:26:18.246224+00:00"
-    },
-    {
       "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
       "source": "AWS Machine Learning",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base",
@@ -629,6 +594,20 @@
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
       "published": "2026-11-28T14:00:00+00:00",
       "covered_at": "2026-11-28T21:12:20.669755+00:00"
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "published": "2026-11-29T15:36:00+00:00",
+      "covered_at": "2026-11-29T21:25:12.659158+00:00"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "published": "2026-11-28T20:45:00+00:00",
+      "covered_at": "2026-11-29T21:25:12.659158+00:00"
     }
   ]
 }
