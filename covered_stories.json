@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base",
-      "published": "2026-11-16T22:43:30+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont",
-      "published": "2026-11-16T22:03:02+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day",
-      "published": "2026-11-16T20:37:47+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain",
-      "published": "2026-11-16T20:00:37+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "The open-source movement wants Jensen Huang back",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
-      "published": "2026-11-16T18:38:47+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "source": "Microsoft Research",
-      "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
-      "published": "2026-11-16T17:01:35+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "Broadening access to AI for scientists",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "published": "2026-11-16T17:00:00+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/openrouter",
-      "published": "2026-11-16T00:00:00+00:00",
-      "covered_at": "2026-11-16T22:58:49.667054+00:00"
-    },
-    {
       "title": "SEC reportedly investigating Nvidia amid Huang exit",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit",
@@ -608,6 +552,62 @@
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
       "published": "2026-11-28T20:45:00+00:00",
       "covered_at": "2026-11-29T21:25:12.659158+00:00"
+    },
+    {
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent",
+      "published": "2026-11-30T23:29:26+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "2026-11-30T22:15:02+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "published": "2026-11-30T21:17:40+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "published": "2026-11-30T18:55:54+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "published": "2026-11-30T18:19:07+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "source": "Microsoft Research",
+      "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "published": "2026-11-30T17:00:54+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30T08:00:00+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "published": "2026-11-30T20:13:36+00:00",
+      "covered_at": "2026-12-01T04:04:43.619672+00:00"
     }
   ]
 }
