@@ -1,34 +1,6 @@
 {
   "stories": [
     {
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues",
-      "published": "2026-11-20T14:55:44+00:00",
-      "covered_at": "2026-11-21T20:11:56.553357+00:00"
-    },
-    {
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood",
-      "published": "2026-11-21T16:00:00+00:00",
-      "covered_at": "2026-11-21T20:11:56.553357+00:00"
-    },
-    {
-      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
-      "published": "2026-11-21T00:14:26+00:00",
-      "covered_at": "2026-11-21T20:11:56.553357+00:00"
-    },
-    {
-      "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
-      "published": "2026-11-20T20:37:31+00:00",
-      "covered_at": "2026-11-21T20:11:56.553357+00:00"
-    },
-    {
       "title": "Why data centers are at the center of the Big Tech backlash",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash",
@@ -496,6 +468,62 @@
       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
       "published": "2026-12-04T18:52:15+00:00",
       "covered_at": "2026-12-04T21:34:24.767629+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "published": "2026-12-05T20:22:40+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "published": "2026-12-03T23:41:53+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "published": "2026-12-03T14:00:00+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "published": "2026-12-05T18:51:03+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "2026-12-04T00:00:00+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "published": "2026-12-03T17:43:50+00:00",
+      "covered_at": "2026-12-05T21:25:07.315145+00:00"
     }
   ]
 }
