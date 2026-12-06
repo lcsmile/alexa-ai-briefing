@@ -1,55 +1,6 @@
 {
   "stories": [
     {
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash",
-      "published": "2026-11-22T18:08:43+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "Meta ads is now available in AWS Quick",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "published": "2026-11-22T01:59:13+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "2026-11-22T00:00:00+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "published": "2026-11-20T00:00:00+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance",
-      "published": "2026-11-21T21:37:10+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
-      "published": "2026-11-21T01:06:42+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "published": "2026-11-20T00:00:00+00:00",
-      "covered_at": "2026-11-22T20:26:26.956366+00:00"
-    },
-    {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
@@ -524,6 +475,20 @@
       "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
       "published": "2026-12-03T17:43:50+00:00",
       "covered_at": "2026-12-05T21:25:07.315145+00:00"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "published": "2026-12-05T01:29:08+00:00",
+      "covered_at": "2026-12-06T21:26:22.508019+00:00"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "published": "2026-12-05T16:45:11+00:00",
+      "covered_at": "2026-12-06T21:26:22.508019+00:00"
     }
   ]
 }
