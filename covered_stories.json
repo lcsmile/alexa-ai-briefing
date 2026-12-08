@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-      "published": "2026-11-23T22:05:50+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "published": "2026-11-23T21:20:00+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "published": "2026-11-23T17:36:08+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/allenai/robotrack",
-      "published": "2026-11-23T17:20:37+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026",
-      "published": "2026-11-23T17:00:08+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "published": "2026-11-23T16:59:40+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-      "published": "2026-11-23T22:02:05+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23T08:00:00+00:00",
-      "covered_at": "2026-11-24T01:08:00.163650+00:00"
-    },
-    {
       "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
@@ -489,6 +433,62 @@
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
       "published": "2026-12-05T16:45:11+00:00",
       "covered_at": "2026-12-06T21:26:22.508019+00:00"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "published": "2026-12-07T23:21:34+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "published": "2026-12-07T23:05:46+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "published": "2026-12-07T21:20:42+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "published": "2026-12-07T18:28:21+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published": "2026-12-07T00:00:00+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "published": "2026-12-07T22:09:17+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "published": "2026-12-07T21:23:35+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "published": "2026-12-07T17:08:31+00:00",
+      "covered_at": "2026-12-08T03:07:04.619601+00:00"
     }
   ]
 }
