@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
-      "published": "2026-11-24T22:27:52+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "published": "2026-11-24T16:34:13+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
-      "published": "2026-11-24T15:15:16+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24T13:00:00+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
-      "published": "2026-11-24T12:30:05+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "published": "2026-11-24T05:01:14+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy",
-      "published": "2026-11-24T21:48:27+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "2026-11-24T11:00:00+00:00",
-      "covered_at": "2026-11-24T23:12:11.926987+00:00"
-    },
-    {
       "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
@@ -489,6 +433,62 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
       "published": "2026-12-07T17:08:31+00:00",
       "covered_at": "2026-12-08T03:07:04.619601+00:00"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "published": "2026-12-08T23:54:44+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "published": "2026-12-08T21:36:23+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "published": "2026-12-08T20:06:21+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "published": "2026-12-08T19:44:47+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "published": "2026-12-08T17:00:00+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "published": "2026-12-08T16:12:03+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "published": "2026-12-08T14:20:38+00:00",
+      "covered_at": "2026-12-09T00:14:41.420351+00:00"
     }
   ]
 }
