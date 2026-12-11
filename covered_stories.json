@@ -1,41 +1,6 @@
 {
   "stories": [
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "published": "2026-11-26T20:03:54+00:00",
-      "covered_at": "2026-11-26T22:30:29.729873+00:00"
-    },
-    {
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward",
-      "published": "2026-11-26T14:00:22+00:00",
-      "covered_at": "2026-11-26T22:30:29.729873+00:00"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "published": "2026-11-26T11:37:17+00:00",
-      "covered_at": "2026-11-26T22:30:29.729873+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-      "published": "2026-11-26T16:00:00+00:00",
-      "covered_at": "2026-11-26T22:30:29.729873+00:00"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published": "2026-11-26T05:05:36+00:00",
-      "covered_at": "2026-11-26T22:30:29.729873+00:00"
-    },
-    {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "source": "Hugging Face",
       "link": "https://huggingface.co/blog/video-trainium3",
@@ -496,6 +461,62 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
       "published": "2026-12-09T17:59:36+00:00",
       "covered_at": "2026-12-10T04:26:23.577278+00:00"
+    },
+    {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "source": "Microsoft Research",
+      "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+      "published": "2026-12-11T02:00:19+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "published": "2026-12-11T00:55:42+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "published": "2026-12-10T22:29:27+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+      "published": "2026-12-10T21:02:53+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published": "2026-12-10T19:15:09+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "published": "2026-12-10T17:06:40+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "source": "NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "published": "2026-12-10T17:00:35+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10T15:00:00+00:00",
+      "covered_at": "2026-12-11T06:44:07.084450+00:00"
     }
   ]
 }
