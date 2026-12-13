@@ -1,20 +1,6 @@
 {
   "stories": [
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "published": "2026-11-28T17:46:47+00:00",
-      "covered_at": "2026-11-28T21:12:20.669755+00:00"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-      "published": "2026-11-28T14:00:00+00:00",
-      "covered_at": "2026-11-28T21:12:20.669755+00:00"
-    },
-    {
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
@@ -545,6 +531,62 @@
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
       "published": "2026-12-11T18:23:07+00:00",
       "covered_at": "2026-12-12T06:41:18.076397+00:00"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "published": "2026-12-12T20:50:56+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11T00:00:00+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "published": "2026-12-11T00:00:00+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "published": "2026-12-10T21:29:28+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "published": "2026-12-10T13:59:25+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "published": "2026-12-12T18:00:00+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
+      "published": "2026-12-10T20:12:17+00:00",
+      "covered_at": "2026-12-13T05:19:50.979203+00:00"
     }
   ]
 }
