@@ -1,20 +1,6 @@
 {
   "stories": [
     {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "published": "2026-11-29T15:36:00+00:00",
-      "covered_at": "2026-11-29T21:25:12.659158+00:00"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "published": "2026-11-28T20:45:00+00:00",
-      "covered_at": "2026-11-29T21:25:12.659158+00:00"
-    },
-    {
       "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent",
@@ -587,6 +573,20 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
       "published": "2026-12-10T20:12:17+00:00",
       "covered_at": "2026-12-13T05:19:50.979203+00:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "published": "2026-12-12T17:27:55+00:00",
+      "covered_at": "2026-12-14T04:31:03.261215+00:00"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "published": "2026-12-13T19:33:17+00:00",
+      "covered_at": "2026-12-14T04:31:03.261215+00:00"
     }
   ]
 }
