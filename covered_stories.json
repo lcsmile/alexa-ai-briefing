@@ -643,6 +643,62 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
       "published": "2026-12-16T19:53:32+00:00",
       "covered_at": "2026-12-16T21:52:43.977188+00:00"
+    },
+    {
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "published": "2026-12-17T18:31:34+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "published": "2026-12-17T18:29:37+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17T17:52:43+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "Global post-election report",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17T17:00:00+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "published": "2026-12-17T09:40:09+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "published": "2026-12-16T16:00:35+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "published": "2026-12-17T18:12:48+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "published": "2026-12-17T18:09:35+00:00",
+      "covered_at": "2026-12-17T18:34:30.381205+00:00"
     }
   ]
 }
