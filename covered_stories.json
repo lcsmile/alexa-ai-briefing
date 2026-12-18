@@ -699,6 +699,62 @@
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
       "published": "2026-12-17T18:09:35+00:00",
       "covered_at": "2026-12-17T18:34:30.381205+00:00"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way",
+      "published": "2026-12-18T17:23:52+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "published": "2026-12-18T16:00:00+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "published": "2026-12-17T21:02:54+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "published": "2026-12-18T01:32:25+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00+00:00",
+      "covered_at": "2026-12-18T18:17:11.171621+00:00"
     }
   ]
 }
