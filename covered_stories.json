@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "published": "2026-12-05T20:22:40+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "2026-12-05T09:00:00+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/qwen4",
-      "published": "2026-12-04T00:00:00+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "published": "2026-12-03T23:41:53+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
-      "published": "2026-12-03T14:00:00+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-      "published": "2026-12-05T18:51:03+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published": "2026-12-04T00:00:00+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "published": "2026-12-03T17:43:50+00:00",
-      "covered_at": "2026-12-05T21:25:07.315145+00:00"
-    },
-    {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
@@ -741,6 +685,48 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
       "published": "2026-12-18T18:44:55+00:00",
       "covered_at": "2026-12-19T17:47:29.081297+00:00"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "published": "2026-12-20T17:26:34+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "published": "2026-12-18T18:17:12+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18T00:00:00+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17T19:24:18+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "published": "2026-12-20T16:10:00+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18T00:00:00+00:00",
+      "covered_at": "2026-12-20T17:53:09.056727+00:00"
     }
   ]
 }
