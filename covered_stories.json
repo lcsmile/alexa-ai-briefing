@@ -1,20 +1,6 @@
 {
   "stories": [
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "published": "2026-12-05T01:29:08+00:00",
-      "covered_at": "2026-12-06T21:26:22.508019+00:00"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-      "published": "2026-12-05T16:45:11+00:00",
-      "covered_at": "2026-12-06T21:26:22.508019+00:00"
-    },
-    {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
@@ -727,6 +713,62 @@
       "link": "https://openai.com/business/customer-stories/qodo",
       "published": "2026-12-18T00:00:00+00:00",
       "covered_at": "2026-12-20T17:53:09.056727+00:00"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "published": "2026-12-21T21:35:40+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "published": "2026-12-21T21:20:55+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "published": "2026-12-21T19:26:41+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T18:12:39+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "published": "2026-12-21T20:14:47+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "published": "2026-12-21T19:58:28+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T17:08:49+00:00",
+      "covered_at": "2026-12-21T21:47:23.900268+00:00"
     }
   ]
 }
