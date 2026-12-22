@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
-      "published": "2026-12-07T23:21:34+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
-      "published": "2026-12-07T23:05:46+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
-      "published": "2026-12-07T21:20:42+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-      "published": "2026-12-07T18:28:21+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published": "2026-12-07T00:00:00+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-      "published": "2026-12-07T22:09:17+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "published": "2026-12-07T21:23:35+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
-      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
-      "published": "2026-12-07T17:08:31+00:00",
-      "covered_at": "2026-12-08T03:07:04.619601+00:00"
-    },
-    {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
@@ -769,6 +713,62 @@
       "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "published": "2026-12-21T17:08:49+00:00",
       "covered_at": "2026-12-21T21:47:23.900268+00:00"
+    },
+    {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "published": "2026-12-22T19:42:53+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "published": "2026-12-22T16:41:50+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published": "2026-12-22T14:02:46+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "published": "2026-12-22T10:00:00+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "published": "2026-12-22T19:38:45+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "published": "2026-12-22T15:45:15+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "covered_at": "2026-12-22T19:59:05.391464+00:00"
     }
   ]
 }
