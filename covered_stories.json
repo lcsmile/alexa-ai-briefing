@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-      "published": "2026-12-08T23:54:44+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "published": "2026-12-08T21:36:23+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "published": "2026-12-08T20:06:21+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "published": "2026-12-08T19:44:47+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "published": "2026-12-08T18:00:00+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
-      "published": "2026-12-08T17:00:00+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
-      "published": "2026-12-08T16:12:03+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "published": "2026-12-08T14:20:38+00:00",
-      "covered_at": "2026-12-09T00:14:41.420351+00:00"
-    },
-    {
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
@@ -769,6 +713,55 @@
       "link": "https://openai.com/index/openai-safety-cases-update",
       "published": "2026-12-22T12:00:00+00:00",
       "covered_at": "2026-12-22T19:59:05.391464+00:00"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "published": "2026-12-23T18:51:10+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "published": "2026-12-23T17:00:00+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "published": "2026-12-23T16:21:50+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23T00:00:00+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "published": "2026-12-23T17:00:00+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "published": "2026-12-23T16:43:29+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "published": "2026-12-22T23:26:22+00:00",
+      "covered_at": "2026-12-23T19:40:25.446826+00:00"
     }
   ]
 }
