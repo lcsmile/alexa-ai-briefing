@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-      "published": "2026-12-10T02:00:00+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin",
-      "published": "2026-12-09T19:24:38+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "published": "2026-12-09T19:14:53+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "2026-12-09T18:00:00+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
-      "published": "2026-12-09T17:59:42+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
-      "published": "2026-12-09T14:54:05+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "published": "2026-12-10T00:38:14+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
-      "published": "2026-12-09T17:59:36+00:00",
-      "covered_at": "2026-12-10T04:26:23.577278+00:00"
-    },
-    {
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "source": "Microsoft Research",
       "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
@@ -762,6 +706,41 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
       "published": "2026-12-22T23:26:22+00:00",
       "covered_at": "2026-12-23T19:40:25.446826+00:00"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "published": "2026-12-24T16:01:28+00:00",
+      "covered_at": "2026-12-24T19:38:01.747656+00:00"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "published": "2026-12-24T10:00:00+00:00",
+      "covered_at": "2026-12-24T19:38:01.747656+00:00"
+    },
+    {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "published": "2026-12-24T01:38:04+00:00",
+      "covered_at": "2026-12-24T19:38:01.747656+00:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "published": "2026-12-24T15:00:00+00:00",
+      "covered_at": "2026-12-24T19:38:01.747656+00:00"
+    },
+    {
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "published": "2026-12-23T23:54:25+00:00",
+      "covered_at": "2026-12-24T19:38:01.747656+00:00"
     }
   ]
 }
