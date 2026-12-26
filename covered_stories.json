@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "2026-12-11T19:00:00+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "published": "2026-12-11T16:12:47+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "published": "2026-12-11T14:59:34+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "published": "2026-12-11T16:05:06+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles",
-      "published": "2026-12-11T21:21:37+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
-      "published": "2026-12-10T19:11:01+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-      "published": "2026-12-11T16:10:27+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-      "published": "2026-12-11T18:23:07+00:00",
-      "covered_at": "2026-12-12T06:41:18.076397+00:00"
-    },
-    {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
@@ -720,6 +664,13 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
       "published": "2026-12-22T23:03:22+00:00",
       "covered_at": "2026-12-25T19:25:02.853512+00:00"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "published": "2026-12-25T23:25:29+00:00",
+      "covered_at": "2026-12-26T18:16:17.919904+00:00"
     }
   ]
 }
