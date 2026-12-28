@@ -1,20 +1,6 @@
 {
   "stories": [
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "published": "2026-12-12T17:27:55+00:00",
-      "covered_at": "2026-12-14T04:31:03.261215+00:00"
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "published": "2026-12-13T19:33:17+00:00",
-      "covered_at": "2026-12-14T04:31:03.261215+00:00"
-    },
-    {
       "title": "AI taught robots to think. Now they need to learn to move.",
       "source": "MIT Technology Review",
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
@@ -636,6 +622,41 @@
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published": "2026-12-26T18:25:12+00:00",
       "covered_at": "2026-12-27T18:32:54.211853+00:00"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "covered_at": "2026-12-28T23:28:49.580423+00:00"
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "published": "2026-12-28T18:05:17+00:00",
+      "covered_at": "2026-12-28T23:28:49.580423+00:00"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "published": "2026-12-28T13:00:38+00:00",
+      "covered_at": "2026-12-28T23:28:49.580423+00:00"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "published": "2026-12-28T21:27:00+00:00",
+      "covered_at": "2026-12-28T23:28:49.580423+00:00"
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "published": "2026-12-28T17:08:11+00:00",
+      "covered_at": "2026-12-28T23:28:49.580423+00:00"
     }
   ]
 }
