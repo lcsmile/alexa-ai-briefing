@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-      "published": "2026-12-15T08:24:23+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "published": "2026-12-15T00:46:47+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "published": "2026-12-14T21:49:44+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-      "published": "2026-12-14T21:38:06+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "published": "2026-12-14T20:02:11+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14T20:00:00+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-      "source": "Microsoft Research",
-      "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
-      "published": "2026-12-14T17:01:03+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "source": "NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "published": "2026-12-14T17:00:57+00:00",
-      "covered_at": "2026-12-15T10:56:38.213062+00:00"
-    },
-    {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
@@ -657,6 +601,34 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "published": "2026-12-28T17:08:11+00:00",
       "covered_at": "2026-12-28T23:28:49.580423+00:00"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "published": "2026-12-29T20:15:00+00:00",
+      "covered_at": "2026-12-29T20:55:23.891780+00:00"
+    },
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "published": "2026-12-29T16:52:04+00:00",
+      "covered_at": "2026-12-29T20:55:23.891780+00:00"
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "published": "2026-12-29T16:50:05+00:00",
+      "covered_at": "2026-12-29T20:55:23.891780+00:00"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "published": "2026-12-29T16:05:00+00:00",
+      "covered_at": "2026-12-29T20:55:23.891780+00:00"
     }
   ]
 }
