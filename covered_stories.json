@@ -1,118 +1,6 @@
 {
   "stories": [
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-      "published": "2026-12-16T03:42:00+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "published": "2026-12-15T20:43:18+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "published": "2026-12-15T18:01:30+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published": "2026-12-15T18:00:53+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "The judgement bubble",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "published": "2026-12-15T18:00:00+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "published": "2026-12-15T23:48:41+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "published": "2026-12-15T19:38:01+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15T18:00:00+00:00",
-      "covered_at": "2026-12-16T06:44:20.217154+00:00"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "published": "2026-12-16T20:48:54+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "published": "2026-12-16T20:36:31+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "published": "2026-12-16T20:03:38+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
-      "published": "2026-12-16T14:00:00+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "Hugging Face Memo Series",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "published": "2026-12-16T12:20:44+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "2026-12-16T00:00:00+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-      "published": "2026-12-16T20:40:00+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
-      "published": "2026-12-16T19:53:32+00:00",
-      "covered_at": "2026-12-16T21:52:43.977188+00:00"
-    },
-    {
       "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
       "source": "AWS Machine Learning",
       "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
@@ -629,6 +517,34 @@
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
       "published": "2026-12-29T16:05:00+00:00",
       "covered_at": "2026-12-29T20:55:23.891780+00:00"
+    },
+    {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "published": "2026-12-30T23:30:18+00:00",
+      "covered_at": "2026-12-30T23:32:10.065662+00:00"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "published": "2026-12-30T15:27:00+00:00",
+      "covered_at": "2026-12-30T23:32:10.065662+00:00"
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+      "published": "2026-12-30T19:26:23+00:00",
+      "covered_at": "2026-12-30T23:32:10.065662+00:00"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "published": "2026-12-30T00:02:26+00:00",
+      "covered_at": "2026-12-30T23:32:10.065662+00:00"
     }
   ]
 }
