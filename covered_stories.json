@@ -1,48 +1,6 @@
 {
   "stories": [
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-      "published": "2026-12-18T23:43:27+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-      "published": "2026-12-18T22:55:08+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
-      "published": "2026-12-18T19:10:24+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "2026-12-18T11:30:00+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-      "published": "2026-12-18T22:19:44+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-      "published": "2026-12-18T18:44:55+00:00",
-      "covered_at": "2026-12-19T17:47:29.081297+00:00"
-    },
-    {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
@@ -489,6 +447,20 @@
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
       "published": "2026-12-29T23:23:56+00:00",
       "covered_at": "2027-01-01T20:58:40.213719+00:00"
+    },
+    {
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence",
+      "published": "2027-01-02T18:53:25+00:00",
+      "covered_at": "2027-01-02T19:01:21.547624+00:00"
+    },
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
+      "published": "2027-01-02T18:12:30+00:00",
+      "covered_at": "2027-01-02T19:01:21.547624+00:00"
     }
   ]
 }
